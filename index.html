@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>FORMA V</title>
+  <meta name="description" content="FORMA V: programul de hipertrofie și estetică pe 16 săptămâni, cu jurnal de antrenament și recomandări.">
+  <meta name="theme-color" content="#0E0C12">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="FORMA V">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="splash" aria-hidden="true">
+    <svg class="sp-v" viewBox="0 0 200 180"><defs><linearGradient id="spg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7D9AC"/><stop offset="1" stop-color="#9A6238"/></linearGradient></defs>
+      <path class="sp-l" d="M14 12 L100 168" pathLength="1"/><path class="sp-r" d="M186 12 L100 168" pathLength="1"/>
+      <path class="sp-in" d="M44 12 L100 114 L156 12" pathLength="1"/><path class="sp-bar" d="M14 12 H186" pathLength="1"/></svg>
+    <p class="sp-name"><span style="--i:0">F</span><span style="--i:1">O</span><span style="--i:2">R</span><span style="--i:3">M</span><span style="--i:4">A</span><span class="gap" style="--i:5">V</span></p>
+    <p class="sp-wk">16 săptămâni</p>
+  </div>
+  <main id="main" class="app"></main>
+  <nav id="nav" class="tabs" aria-label="Navigare"></nav>
+  <section id="live" class="live" aria-label="Antrenamentul în desfășurare" hidden></section>
+  <div id="sheet" class="sheet" hidden></div>
+  <noscript>FORMA V are nevoie de JavaScript.</noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
